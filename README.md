@@ -36,6 +36,6 @@ A fundamental credit-quality ranking model covering **8 Indian Non-Banking Finan
 
 ## Author
 
-**Sanika Patil**  
-PGDM Finance (Batch 2025–2027), N. L. Dalmia Institute of Management Studies & Research  
-[GitHub Profile](https://github.com/sanika-analytics) · [sanika.anil.patil@nldalmia.edu.in](mailto:sanika.anil.patil@nldalmia.edu.in)
+**Sanika Patil**
+PGDM Finance (Batch 2025–2027), N. L. Dalmia Institute of Management Studies & Research
+[@sanikapatil-fin](https://github.com/sanikapatil-fin) · [sanika.anil.patil@nldalmia.edu.in](mailto:sanika.anil.patil@nldalmia.edu.in)
